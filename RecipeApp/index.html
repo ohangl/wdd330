@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Recipe Sharing App</title>
+        <meta name="description" content="An app for people who wants to share recipes or learn new ones">
+        <meta name="author" content="Angela Chacon">
+        <meta property="og:title" content="Recipe Sharing App">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://ohangl.github.io/wdd330/RecipeApp">
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@600&family=Open+Sans:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    </head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="https://img.icons8.com/ios-filled/50/E67E22/chef-hat.png" alt="App Icon" class="icon-hat"/>
+            <img src="https://img.icons8.com/ios-filled/50/E67E22/speech-bubble.png" alt="App Icon" class="icon-bubble"/>
+            <h1>Community Recipes</h1>
+        </div>
+        <nav>
+            <button id="home-btn">Home</button>
+            <button id="add-recipe-btn">Add Recipe</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="controls">
+            <div class="search-container">
+                <input type="search" id="search-bar" placeholder="Search by name or ingredient...">
+            </div>
+            <div class="filter-container">
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="Breakfast">Breakfast</option>
+                    <option value="Lunch">Lunch</option>
+                    <option value="Dinner">Dinner</option>
+                    <option value="Dessert">Dessert</option>
+                    <option value="Vegetarian">Vegetarian</option>
+                </select>
+            </div>
+        </section>
+
+        <section id="recipe-list-view">
+            <div id="recipe-list" class="recipe-grid">
+                </div>
+        </section>
+
+        <section id="recipe-detail-view" class="hidden">
+            </section>
+
+        <section id="recipe-submission-view" class="hidden">
+            <form id="submission-form">
+                <h2>Submit Your Recipe</h2>
+                <input type="text" id="recipe-name" placeholder="Recipe Name" required>
+                <input type="text" id="recipe-description" placeholder="Brief Description" required>
+                <textarea id="recipe-ingredients" placeholder="Enter ingredients, separated by commas" rows="5" required></textarea>
+                <textarea id="recipe-instructions" placeholder="Enter cooking instructions" rows="10" required></textarea>
+                <select id="recipe-category" required>
+                    <option value="" disabled selected>Select a category</option>
+                    <option value="Breakfast">Breakfast</option>
+                    <option value="Lunch">Lunch</option>
+                    <option value="Dinner">Dinner</option>
+                    <option value="Dessert">Dessert</option>
+                    <option value="Vegetarian">Vegetarian</option>
+                </select>
+                <button type="submit">Submit Recipe</button>
+            </form>
+        </section>
+
+        <div id="user-feedback" class="feedback-message hidden"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Community Recipe Sharing App</p>
+    </footer>
+
+    <script src="app.js" type="module" defer></script>
+</body>
+</html>
